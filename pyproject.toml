@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geoai-lulc-refinement"
+version = "0.3.0"
+description = "ArcPy-style toolkit for post-segmentation GeoAI refinement and GIS-ready LULC production."
+requires-python = ">=3.9"
+authors = [{name = "Shah Imran Ahsan Chowdhury"}]
+readme = "README.md"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]

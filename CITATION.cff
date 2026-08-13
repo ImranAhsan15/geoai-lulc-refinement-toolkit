@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software in research or technical work, please cite the repository release."
+title: "GeoAI LULC Refinement Toolkit"
+type: software
+authors:
+  - family-names: "Chowdhury"
+    given-names: "Shah Imran Ahsan"
+version: 0.3.0
+keywords:
+  - "GIS"
+  - "GeoAI"
+  - "land use land cover"
+  - "semantic segmentation"
+  - "post-processing"
+  - "ArcPy"
+  - "remote sensing"
